@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Reveal } from "@/components/motion/Reveal";
 import { brands } from "@/content/home";
+import { asset } from "@/lib/asset";
 
 /** Warm-grey strip of partner logos. Logos are muted and come up to full strength on hover. */
 export function BrandsStrip() {
@@ -18,7 +19,7 @@ export function BrandsStrip() {
             <li key={b.name} className="group grid h-16 place-items-center rounded-[12px] bg-white px-3">
               {/* SVGs are served as-is; the image optimiser doesn't handle SVG. */}
               <Image
-                src={b.logo}
+                src={asset(b.logo)}
                 alt={b.name}
                 width={220}
                 height={60}

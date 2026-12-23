@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Design tokens — Asian Building Materials design system v4 (V4 Home artboard). */
+/* Design tokens — SkyBuild design system v4 (V4 Home artboard). */
 @theme {
   /* Reset Tailwind's default palette so only brand colours exist. */
   --color-*: initial;

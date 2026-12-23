@@ -22,11 +22,11 @@ const plexArabic = IBM_Plex_Sans_Arabic({
 });
 
 export const metadata: Metadata = {
-  title: "Asian Building Materials — Building materials for every project in Qatar",
+  title: "SkyBuild — Building materials for every project in Qatar",
   description:
     "We import, stock and supply genuine construction, finishing and MEP materials — wholesale for the trade, retail for everyone, from our Doha warehouse.",
   openGraph: {
-    title: "Asian Building Materials Co. W.L.L",
+    title: "SkyBuild",
     description: "Building materials trading in Qatar — wholesale, retail and project supply.",
     type: "website",
     locale: "en_QA",

@@ -12,7 +12,7 @@ import { StatsBand } from "@/components/sections/StatsBand";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { TopStrip } from "@/components/sections/TopStrip";
 import { WhoWeAre } from "@/components/sections/WhoWeAre";
-import { WhyAbm } from "@/components/sections/WhyAbm";
+import { WhyUs } from "@/components/sections/WhyUs";
 
 /** V4 Home — section order follows the "V4 · Home" artboard. */
 export default function Home() {
@@ -34,7 +34,7 @@ export default function Home() {
         <ShopByCategory />
         <ReadyStock />
         <HowWeSupply />
-        <WhyAbm />
+        <WhyUs />
         <HowToOrder />
         <Testimonials />
         <Faq />

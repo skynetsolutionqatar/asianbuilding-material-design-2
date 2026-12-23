@@ -1,4 +1,4 @@
-import { ArchMotif, WhatsAppIcon } from "@/components/icons";
+import { TowerMotif, WhatsAppIcon } from "@/components/icons";
 import { Parallax } from "@/components/motion/Parallax";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitHeading } from "@/components/motion/SplitHeading";
@@ -17,7 +17,7 @@ export function CtaCard() {
         >
           {/* Sits behind the headline, clear of the small body text; hidden on phones where they stack. */}
           <Parallax amount={30} className="pointer-events-none absolute -bottom-24 -left-10 hidden h-[288px] w-[240px] opacity-20 sm:block">
-            <ArchMotif stroke="var(--color-brand)" className="size-full" />
+            <TowerMotif stroke="var(--color-brand)" className="size-full" />
           </Parallax>
           <SplitHeading className="relative flex-[1_1_420px] text-display-m">
             {cta.title} <span className="text-brand">{cta.accent}</span>

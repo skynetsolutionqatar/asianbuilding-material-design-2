@@ -132,17 +132,17 @@ export function Icon({ name, ...p }: IconProps & { name: IconName }) {
 
 /* ---------- Brand motif ---------- */
 
-/** The arch-and-bars mark from the logo, used large and faded. */
-export function ArchMotif({
+/** The rising-towers mark from the logo, used large and faded. */
+export function TowerMotif({
   stroke = "currentColor",
   weight = "regular",
   ...p
 }: SVGProps<SVGSVGElement> & { weight?: "regular" | "bold" }) {
-  const [arch, bars] = weight === "bold" ? [14, 10] : [12, 8];
+  const strokeWidth = weight === "bold" ? 14 : 12;
   return (
     <svg viewBox="0 0 200 240" fill="none" aria-hidden focusable={false} {...p}>
-      <path d="M20 240 V100 A80 80 0 0 1 180 100 V240" stroke={stroke} strokeWidth={arch} />
-      <path d="M60 240V110M84 240V86M108 240V80M132 240V86M156 240V110" stroke={stroke} strokeWidth={bars} />
+      <path d="M140 234V36L192 10V234Z" stroke={stroke} strokeWidth={strokeWidth} />
+      <path d="M8 234V150L60 124V234ZM74 234V93L126 67V234Z" stroke={stroke} strokeWidth={strokeWidth} />
     </svg>
   );
 }

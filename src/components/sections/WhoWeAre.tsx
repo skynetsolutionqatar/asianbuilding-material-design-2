@@ -1,4 +1,4 @@
-import { ArchMotif, CheckIcon } from "@/components/icons";
+import { TowerMotif, CheckIcon } from "@/components/icons";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitHeading } from "@/components/motion/SplitHeading";
 import { Button } from "@/components/ui/Button";
@@ -29,7 +29,7 @@ export function WhoWeAre() {
             className="h-[162px] rounded-md sm:h-[212px]"
           />
           <div className="flex h-[162px] flex-col justify-between rounded-md bg-surface-deep p-5 text-white sm:h-[212px] sm:p-6">
-            <ArchMotif stroke="var(--color-brand)" weight="bold" className="h-[54px] w-[45px] sm:h-[67px] sm:w-14" />
+            <TowerMotif stroke="var(--color-brand)" weight="bold" className="h-[54px] w-[45px] sm:h-[67px] sm:w-14" />
             <span className="flex flex-col">
               <span className="text-[34px] leading-[1.2] font-medium sm:text-[44px]">{whoWeAre.since.value}</span>
               <span className="text-label text-on-deep-muted sm:text-body">{whoWeAre.since.label}</span>

@@ -62,7 +62,7 @@ export function Header() {
       )}
     >
       <div className="wrap flex items-center justify-between gap-x-8 gap-y-3.5 py-4">
-        <a href="#" aria-label="Asian Building Materials — home" className="block shrink-0">
+        <a href="#" aria-label="SkyBuild — home" className="block shrink-0">
           <Logo height={46} priority />
         </a>
 

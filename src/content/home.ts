@@ -39,7 +39,7 @@ export const hero = {
     { icon: "box", label: "Ready stock in Doha" },
     { icon: "truck", label: "Delivery across Qatar" },
   ] satisfies { icon: IconName; label: string }[],
-  photo: { src: "/hero/hero1.jpg", alt: "ABM warehouse aisles with racked building materials" },
+  photo: { src: "/hero/hero1.jpg", alt: "SkyBuild warehouse aisles with racked building materials" },
   stockStat: { value: "2,500+", label: "Products in stock today" },
 };
 
@@ -60,7 +60,7 @@ export const brands = {
 export const whoWeAre = {
   eyebrow: "Who we are",
   title: "A Qatar trading house for building materials",
-  body: "Asian Building Materials Co. W.L.L imports and distributes construction, finishing and MEP materials across Qatar. We buy direct from manufacturers and authorised distributors, hold deep stock at our Industrial Area warehouse, and sell at fair trade prices to contractors, resellers and homeowners.",
+  body: "SkyBuild imports and distributes construction, finishing and MEP materials across Qatar. We buy direct from manufacturers and authorised distributors, hold deep stock at our Industrial Area warehouse, and sell at fair trade prices to contractors, resellers and homeowners.",
   points: [
     "Genuine, traceable products",
     "Wholesale and retail pricing",
@@ -68,7 +68,7 @@ export const whoWeAre = {
     "Trade accounts and credit",
   ],
   photos: {
-    team: { src: "/about/1.jpg", alt: "ABM sales team serving a customer at the trade counter" },
+    team: { src: "/about/1.jpg", alt: "SkyBuild sales team serving a customer at the trade counter" },
     showroom: { src: "/about/2.jpg", alt: "Tile and stone showroom with large-format slab displays" },
   },
   since: { value: "2008", label: "Trading in Qatar since" },
@@ -106,7 +106,7 @@ export const readyStock = {
   eyebrow: "Ready stock",
   title: "Fast-moving items, in stock now",
   aside: "Collect today from our warehouse or get it delivered to site. Ask for trade prices on bulk quantities.",
-  note: "Product names and specs are examples — replace with ABM's real fast-moving lines.",
+  note: "Product names and specs are examples — replace with SkyBuild's real fast-moving lines.",
   items: [
     { name: "OPC Cement, 50 kg bag", spec: "Type I · ASTM C150 · pallet of 40", inStock: true, image: "/product/cement.jpg", alt: "Cement bags" },
     { name: "Deformed rebar, 16 mm", spec: "Grade 60 · 12 m lengths · per tonne", inStock: true, image: "/product/rebar.jpg", alt: "Rebar bundles" },
@@ -127,11 +127,11 @@ export const howWeSupply = {
   ],
 };
 
-export const whyAbm = {
-  eyebrow: "Why ABM",
+export const whyUs = {
+  eyebrow: "Why SkyBuild",
   title: "A trading partner you can rely on",
   body: "Contractors, resellers and homeowners come back for the same reasons: genuine stock, fair prices and straight answers.",
-  photo: { src: "/hero/hero2.jpg", alt: "Forklift loading materials in the ABM warehouse" },
+  photo: { src: "/hero/hero2.jpg", alt: "Forklift loading materials in the SkyBuild warehouse" },
   features: [
     { icon: "shield", title: "Genuine, certified products", text: "Bought from manufacturers and authorised distributors, with data sheets and test certificates." },
     { icon: "tag", title: "Competitive trade pricing", text: "Direct sourcing and volume buying keep our wholesale rates sharp." },
@@ -187,11 +187,11 @@ export const cta = {
 
 export const footer = {
   about: "Importers, wholesalers and retailers of construction, finishing and MEP materials in Qatar.",
-  arabicName: "مواد البناء الآسيوية",
+  arabicName: "سكاي بيلد",
   columns: [
     { title: "Quick links", links: ["Home", "About us", "Products", "Contact us"] },
     { title: "Products", links: ["Cement & concrete", "Steel & metal", "Tiles & finishing", "Plumbing & electrical"] },
   ],
-  legal: "© 2026 Asian Building Materials Co. W.L.L. All rights reserved. CR No. [XXXXX]",
+  legal: "© 2026 SkyBuild. All rights reserved. CR No. [XXXXX]",
   socials: ["Facebook", "Instagram", "LinkedIn"],
 };

@@ -1,4 +1,4 @@
-import { ArchMotif } from "@/components/icons";
+import { TowerMotif } from "@/components/icons";
 import { Parallax } from "@/components/motion/Parallax";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitHeading } from "@/components/motion/SplitHeading";
@@ -12,7 +12,7 @@ export function HowWeSupply() {
   return (
     <section className="relative overflow-hidden bg-surface-brand text-on-brand">
       <Parallax amount={-18} className="pointer-events-none absolute -bottom-[110px] -left-[70px] h-[552px] w-[460px] opacity-[0.14]">
-        <ArchMotif stroke="var(--color-on-brand)" className="size-full" />
+        <TowerMotif stroke="var(--color-on-brand)" className="size-full" />
       </Parallax>
 
       <div className="wrap relative flex flex-wrap items-center gap-12 py-20">

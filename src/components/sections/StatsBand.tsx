@@ -7,7 +7,7 @@ import { stats } from "@/content/home";
 /** Charcoal band of four headline numbers split by dashed orange rules. */
 export function StatsBand() {
   return (
-    <section aria-label="ABM in numbers" className="bg-surface-deep text-white">
+    <section aria-label="SkyBuild in numbers" className="bg-surface-deep text-white">
       <div className="wrap flex flex-wrap justify-between gap-8 py-14">
         {stats.map((s, i) => (
           <Fragment key={s.label}>
